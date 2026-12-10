@@ -4,6 +4,8 @@
 
 **The small desktop app that syncs your Age of Empires II games to [buildorder.gg](https://buildorder.gg).**
 
+Written in Rust · ~2 MB · no runtime to install
+
 </div>
 
 ---
@@ -17,6 +19,15 @@ That's it. No manual upload, no file picker, no browser tab to keep open.
 
 Your games then appear on [buildorder.gg](https://buildorder.gg), scored against the build
 order you're practising.
+
+## Why it's small
+
+The client is a single native binary written in Rust — no Electron, no bundled browser, no
+Node runtime. It idles at a few megabytes of RAM and does nothing until a new replay appears
+in your save folder.
+
+That also means it starts instantly with Windows or your desktop session, and stays out of
+the way while you play.
 
 ## Install
 
