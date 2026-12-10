@@ -69,19 +69,14 @@ buildorder-watcher run --dir "~/Games/Age of Empires 2 DE/<steam-id>/savegame"
 
 `buildorder-watcher status` prints the local state (paired or not, last sync, pending files).
 
-## Building from source
+## About this repository
 
-Requires Rust 1.88+.
+This repository is the **download channel** for the client: it hosts the installers
+attached to each release, and nothing else. The source code is not published here.
 
-```bash
-git clone https://github.com/buildorder-gg/watcher.git
-cd watcher
-cargo build --release
-```
-
-The binary lands in `target/release/buildorder-watcher`. Release builds for all platforms
-are produced in Docker so the toolchain is pinned — see `Dockerfile.release`.
+Every release is built from a pinned Rust toolchain in Docker, so the binaries are
+reproducible from one release to the next.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+The client is distributed under the MIT license — see [LICENSE](LICENSE).
