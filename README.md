@@ -26,8 +26,8 @@ The client is a single native binary written in Rust — no Electron, no bundled
 Node runtime. It idles at a few megabytes of RAM and does nothing until a new replay appears
 in your save folder.
 
-That also means it starts instantly with Windows or your desktop session, and stays out of
-the way while you play.
+That also means it starts instantly with your session and stays out of the way while you
+play.
 
 ## Install
 
